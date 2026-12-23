@@ -35,4 +35,6 @@ export const ENDPOINTS = {
   acquisition: "/admin/acquisition",
   comms: "/admin/comms",
   billing: "/admin/billing",
+  /** Quote to cash for enterprise contracts. Not on the server yet: see docs/commercial-api.md. */
+  commercial: "/admin/commercial",
 } as const;

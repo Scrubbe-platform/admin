@@ -2,13 +2,17 @@
 
 import {
   Activity,
+  Banknote,
   Briefcase,
   Building2,
   CalendarDays,
   CreditCard,
   FileClock,
+  FileSignature,
+  FileText,
   Filter,
   Inbox,
+  Landmark,
   LayoutDashboard,
   LayoutGrid,
   ListChecks,
@@ -21,6 +25,8 @@ import {
   Settings,
   ShieldAlert,
   ShieldCheck,
+  Stamp,
+  Tags,
   UserCircle,
   Users,
   type LucideIcon,
@@ -56,8 +62,19 @@ const GROUPS: Array<{ title: string | null; items: NavItem[] }> = [
   {
     title: "Revenue",
     items: [
+      { href: "/quotations", label: "Quotations", icon: FileText, needs: "billing.read" },
+      { href: "/approvals", label: "Approvals", icon: Stamp, needs: "billing.read" },
+      { href: "/contracts", label: "Contracts", icon: FileSignature, needs: "billing.read" },
+      { href: "/accounts", label: "Accounts", icon: Landmark, needs: "billing.read" },
       { href: "/billing", label: "Billing", icon: Receipt, needs: "billing.read" },
       { href: "/subscriptions", label: "Subscriptions", icon: CreditCard, needs: "billing.read" },
+    ],
+  },
+  {
+    title: "Commercial settings",
+    items: [
+      { href: "/pricing", label: "Pricing", icon: Tags, needs: "billing.read" },
+      { href: "/finance", label: "Finance", icon: Banknote, needs: "billing.read" },
     ],
   },
   {

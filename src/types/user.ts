@@ -29,6 +29,13 @@ export type Capability =
   | "audit.read"
   | "billing.read"
   | "billing.write"
+  // Commercial console. See src/lib/commercial/access.ts for who gets them.
+  | "commercial.quote"
+  | "commercial.approve"
+  | "finance.approve"
+  | "executive.approve"
+  | "pricing.manage"
+  | "finance.manage"
   | "content.write"
   | "comms.read"
   | "comms.write"
